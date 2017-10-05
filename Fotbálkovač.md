@@ -3,17 +3,17 @@ Jednoduchá webová aplikace pro vedení statistik fotbálkových utkání.
 
 ## Hlavní funkce
 * rychlé zadávání odehraných utkání
- * skóre
- * pozice (útočník, obránce)
- * kolik gólů který hráč dal
+  * skóre
+  * pozice (útočník, obránce)
+  * kolik gólů který hráč dal
 * komentáře jednotlivých utkání
 * foto k zápasům
 * registrace pro časté hráče
- * profil s fotkou
+  * profil s fotkou
 * žebříčky podle různých kritérií (např. počet gólů za poslední měsíc, nejvíc zápasů za rok, apod.)
 * administrace registrovaných uživatelů
- * nastavení rolí (admin, normální, host)
- * blokování/mazání starých uživatelů
+  * nastavení rolí (admin, normální, host)
+  * blokování/mazání starých uživatelů
 
 ## Možná rozšíření
 * grafy vývoje v žebříčku
